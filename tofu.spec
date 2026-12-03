@@ -1,7 +1,7 @@
 %define name		tofu
 %define oname		Tofu
 %define version		0.5
-%define release		9
+%define release		10
 
 Summary:	Network game engine written with python and twisted
 Name:		%{name}
@@ -10,7 +10,7 @@ Release:	%{release}
 Source0:	%{oname}-%{version}.tar.bz2
 License:	LGPL
 Group:		Development/Python
-URL:		https://pyserial.sourceforge.net
+URL:		https://pyserial.sourceforge.net/
 BuildRoot:	%{_tmppath}/%{name}-buildroot
 %py_requires -d
 BuildArch:	noarch
